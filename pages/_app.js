@@ -5,7 +5,7 @@ export default function App() {
   return (
     <>
       <Head>
-        <title>Filmiway — Rebranded to Does It Get Awkward</title>
+        <title>Filmiway — Rebranded to Does It Get Awkward?</title>
         <meta name="robots" content="noindex, nofollow, noarchive" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -99,7 +99,7 @@ export default function App() {
                 marginTop: '4px',
               }}
             >
-              Does It Get Awkward
+              Does It Get Awkward?
             </span>
           </h1>
 
